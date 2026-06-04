@@ -134,8 +134,3 @@ This project demonstrates how Deep Learning can be used to identify potato leaf 
 
 ---
 
-## 👨‍💻 Author
-
-Kevin Lobo
-
-Data Science & Machine Learning Enthusiast
